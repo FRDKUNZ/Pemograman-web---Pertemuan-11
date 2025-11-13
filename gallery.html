@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galeri Gambar</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="top-bar">
+        <h2>Profil Diri &amp; Galeri Gambar</h2>
+
+        <nav class="nav">
+            <a href="index.html">Profil</a>
+            <a href="gallery.html" class="active">Galeri</a>
+            <a href="contact.html">Kontak</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 class="page-title">Galeri Gambar</h1>
+        <p class="page-intro">
+            Berikut beberapa foto favorit saya. Pada beberapa gambar saya gunakan
+            <em>inline CSS</em> untuk mengatur warna dan ketebalan border serta posisi (float).
+        </p>
+
+        <section class="gallery">
+
+            <!-- Gambar 1: INLINE CSS (border + float kiri) -->
+            <figure class="gallery-item"
+                    style="border: 4px solid #ff9800; float: left; margin: 10px;">
+                <img src="https://img.freepik.com/premium-photo/asian-handsome-student-his-way-back-home_8595-12117.jpg" alt="Foto 1" />
+                <figcaption>Foto santai di kampus.</figcaption>
+            </figure>
+
+            <!-- Gambar 2: INLINE CSS (border + float kanan) -->
+            <figure class="gallery-item"
+                    style="border: 4px dashed #3f51b5; float: right; margin: 10px;">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.IJg3V2FBes3oqNdcyoVWDAHaE7?cb=ucfimgc2&w=626&h=417&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Foto 2" />
+                <figcaption>Pemandangan favorit saat sore hari.</figcaption>
+            </figure>
+
+            <!-- Gambar 3 & 4: pakai class dari eksternal CSS -->
+            <figure class="gallery-item">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.1rayHqrBtJUvz3v6Ezv2CAHaE7?cb=ucfimgc2&w=2000&h=1331&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Foto 3" />
+                <figcaption>Aktivitas bersama teman.</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="https://www.umn.ac.id/wp-content/uploads/2022/10/tips-lancar-kuliah.jpg" alt="Foto 4" />
+                <figcaption>Hobi atau aktivitas lain.</figcaption>
+            </figure>
+
+            <div class="clear-fix"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        &copy; 2025 - Galeri Gambar
+    </footer>
+</body>
+</html>
